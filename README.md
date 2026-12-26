@@ -25,7 +25,7 @@ First-year Computer Science (Co-op) student at McMaster University, seeking a **
 
 ## 🚀 Featured Project
 
-### 🛡️ [P.I.F.F.A.I.](https://github.com/Alv-P): Prompt Injection Firewall for AI
+### 🛡️ [P.I.F.F.A.I.](https://github.com/Alv-P/P.I.F.F.A.I): Prompt Injection Firewall for AI
 `Python` `FastAPI` `Groq API` `PyMuPDF` `Docker` · *Open source, solo project*
 
 A reverse-proxy security layer that screens user prompts and uploaded documents (PDF, DOCX, XLSX, legacy Office) for direct and indirect prompt injection **before** they reach an LLM.
